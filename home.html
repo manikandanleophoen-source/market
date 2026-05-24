@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Market</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+
+      <h2>Super Market</h2>
+
+      <a href="admin.html" style="color:white;font-size:22px;">
+        <i class="fa fa-gear"></i>
+      </a>
+
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+
+      <i class="fa fa-search"></i>
+
+      <input type="text" placeholder="Search">
+
+      <i class="fa fa-camera"></i>
+
+      <i class="fa fa-microphone"></i>
+
+    </div>
+
+  </div>
+
+  <!-- Suggested -->
+  <h3 class="title">Suggested For You</h3>
+
+  <!-- Products -->
+  <div class="books-container" id="booksContainer"></div>
+
+  <!-- Bottom Bar -->
+  <div class="bottom-bar">
+
+    <div class="menu">
+      <i class="fa fa-home"></i>
+      <span>Home</span>
+    </div>
+
+    <div class="menu">
+      <i class="fa fa-cart-shopping"></i>
+      <span>Cart</span>
+    </div>
+
+    <div class="menu">
+      <i class="fa fa-user"></i>
+      <span>Account</span>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
